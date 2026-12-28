@@ -25,12 +25,13 @@ I enjoy building practical, secure, and scalable tech solutions that solve real-
   <img src="https://img.shields.io/badge/Cybersecurity-000000?style=for-the-badge&logo=kalilinux&logoColor=white" />
   
 </p>
+
 - **Languages:** Python, C++, Rust, Go, JavaScript, Julia
 - **AI & Data:** Machine Learning, Random Forest, Isolation Forest, Q-Learning, Plotly, Streamlit
 - **Visualization & Frameworks:** Three.js, PyDeck, OpenCV
 - **Cybersecurity:** Ethical Hacking, Vulnerability Assessment, Intrusion & Anomaly Detection, RBAC
 - **Tools & Databases:** Git, GitHub, SQLite, WebSockets, API Development
-
+  
 ---
 
 ### 📊 GitHub Stats
