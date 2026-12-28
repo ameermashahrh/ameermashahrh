@@ -23,6 +23,13 @@ I enjoy building practical, secure, and scalable tech solutions that solve real-
 
 ---
 
+### 📊 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ameermashahrh&show_icons=true&theme=tokyonight" alt="Ameer's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ameermashahrh&layout=compact&theme=tokyonight" alt="Top Languages" />
+</p>
+---
+
 ### 📫 Connect with Me
 - **Portfolio:** [ameermashahrh.vercel.app](https://ameermashahrh.vercel.app)
 - **LinkedIn:** [linkedin.com/in/ameer-mashahreh-881896398](https://linkedin.com/in/ameer-mashahreh-881896398)
