@@ -15,6 +15,7 @@ I enjoy building practical, secure, and scalable tech solutions that solve real-
 ---
 
 ### 🛠️ Tech Stack & Skills
+
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
@@ -22,6 +23,7 @@ I enjoy building practical, secure, and scalable tech solutions that solve real-
   <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/Cybersecurity-000000?style=for-the-badge&logo=kalilinux&logoColor=white" />
+  
 </p>
 - **Languages:** Python, C++, Rust, Go, JavaScript, Julia
 - **AI & Data:** Machine Learning, Random Forest, Isolation Forest, Q-Learning, Plotly, Streamlit
